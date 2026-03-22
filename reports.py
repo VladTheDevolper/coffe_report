@@ -22,7 +22,7 @@ def median_coffee_report(data):
     for name, amounts in student_spending.items():
         median = statistics.median(amounts)
         result.append({'Студент': name, 'Медиана': round(median, 2)})
-    result.sort(key=lambda x: X['Медиана'], reverse=True)
+    result.sort(key=lambda x: x['Медиана'], reverse=True)
     return tabulate(result, headers='keys', tablefmt='grid')
 
 def generate_report(report_name, data):
